@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-26T09:51:31.509Z",
+  "updatedAt": "2026-11-29T17:47:50.941Z",
   "problems": [
+    {
+      "frontendId": "11",
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "problemName": "0011-container-with-most-water",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/container-with-most-water/",
+      "folderPath": "LeetCode Solutions/Medium/0011-container-with-most-water/",
+      "readmePath": "LeetCode Solutions/Medium/0011-container-with-most-water/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0011-container-with-most-water.cpp",
+          "path": "LeetCode Solutions/Medium/0011-container-with-most-water/C++/0011-container-with-most-water.cpp",
+          "sha": "501c6f078b7cab1bd27341cdead32ad8a618bab1",
+          "lastSyncedAt": "2026-11-29T17:47:50.941Z"
+        }
+      ]
+    },
     {
       "frontendId": "136",
       "title": "Single Number",
