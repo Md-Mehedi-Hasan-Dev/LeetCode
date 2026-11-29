@@ -1,6 +1,6 @@
-# Pandas
+# LeetCode Solutions
 
-Solutions to LeetCode Pandas problems using Python.
+Solutions to LeetCode problems.
 
 <!---LeetHub Summary Start-->
 ## LeetHub Summary
