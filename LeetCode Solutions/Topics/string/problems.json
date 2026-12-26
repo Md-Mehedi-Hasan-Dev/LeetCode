@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-26T12:26:59.195Z",
+  "updatedAt": "2026-12-26T12:27:16.487Z",
   "problems": [
     {
       "frontendId": "20",
@@ -23,7 +23,7 @@
           "filename": "0020-valid-parentheses.cpp",
           "path": "LeetCode Solutions/Easy/0020-valid-parentheses/C++/0020-valid-parentheses.cpp",
           "sha": "781db42d245035cf68997ae62537f2d3ccea014c",
-          "lastSyncedAt": "2026-11-26T09:47:53.180Z"
+          "lastSyncedAt": "2026-12-26T12:27:16.487Z"
         }
       ]
     },
