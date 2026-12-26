@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-26T12:27:07.033Z",
+  "updatedAt": "2026-12-26T12:31:19.944Z",
   "problems": [
     {
       "frontendId": "217",
@@ -24,6 +24,26 @@
           "path": "LeetCode Solutions/Easy/0217-contains-duplicate/C++/0217-contains-duplicate.cpp",
           "sha": "76cf15ed53741611b73c061eadd280b1e9a63194",
           "lastSyncedAt": "2026-12-26T12:26:26.095Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "problemName": "0383-ransom-note",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/ransom-note/",
+      "folderPath": "LeetCode Solutions/Easy/0383-ransom-note/",
+      "readmePath": "LeetCode Solutions/Easy/0383-ransom-note/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0383-ransom-note.cpp",
+          "path": "LeetCode Solutions/Easy/0383-ransom-note/C++/0383-ransom-note.cpp",
+          "sha": "b8bf39dafce3acdeeb8f09108a49b3df29c32e1b",
+          "lastSyncedAt": "2026-12-26T12:31:19.944Z"
         }
       ]
     },
