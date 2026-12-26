@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T12:26:26.095Z",
+  "updatedAt": "2026-12-26T12:26:35.684Z",
   "problems": [
     {
       "frontendId": "11",
@@ -63,7 +63,7 @@
           "filename": "0136-single-number.cpp",
           "path": "LeetCode Solutions/Easy/0136-single-number/C++/0136-single-number.cpp",
           "sha": "a5f7f61b66ce61c48b9ce7d096108a11c9f93651",
-          "lastSyncedAt": "2026-11-26T09:51:27.007Z"
+          "lastSyncedAt": "2026-12-26T12:26:35.684Z"
         }
       ]
     },
