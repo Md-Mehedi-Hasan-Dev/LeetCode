@@ -7,17 +7,16 @@ Solutions to LeetCode problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 19 | 9 | 10 | 0 |
+| 20 | 10 | 10 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 14 |
+| 0 days | 2 days | 15 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-02-01 | 2 |
 | 2026-02-04 | 3 |
 | 2026-02-06 | 1 |
 | 2026-02-08 | 1 |
@@ -31,27 +30,28 @@ Solutions to LeetCode problems.
 | 2026-11-11 | 1 |
 | 2026-11-26 | 2 |
 | 2026-11-29 | 1 |
+| 2026-12-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 53% |
-| Breadth-First Search | 8 | 42% |
-| Depth-First Search | 8 | 42% |
-| Matrix | 5 | 26% |
-| Union-Find | 5 | 26% |
-| Database | 3 | 16% |
-| Graph Theory | 3 | 16% |
-| Hash Table | 3 | 16% |
-| Stack | 3 | 16% |
-| String | 3 | 16% |
+| Array | 11 | 55% |
+| Breadth-First Search | 8 | 40% |
+| Depth-First Search | 8 | 40% |
+| Matrix | 5 | 25% |
+| Union-Find | 5 | 25% |
+| Database | 3 | 15% |
+| Graph Theory | 3 | 15% |
+| Hash Table | 3 | 15% |
+| Stack | 3 | 15% |
+| String | 3 | 15% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 10 |
+| [Array](Topics/array/) | 11 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 8 |
@@ -59,6 +59,7 @@ Solutions to LeetCode problems.
 | [Database](Topics/database/) | 3 |
 | [Depth-First Search](Topics/depth-first-search/) | 8 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Graph Theory](Topics/graph/) | 3 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 3 |
