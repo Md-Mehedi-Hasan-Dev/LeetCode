@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-26T12:28:01.778Z",
+  "updatedAt": "2026-12-26T12:28:11.638Z",
   "problems": [
     {
       "frontendId": "200",
@@ -23,7 +23,7 @@
           "filename": "0200-number-of-islands.cpp",
           "path": "LeetCode Solutions/Medium/0200-number-of-islands/C++/0200-number-of-islands.cpp",
           "sha": "a2c004ca141f8f21432514cc43f0497b8a6d3ae0",
-          "lastSyncedAt": "2026-11-26T09:48:47.333Z"
+          "lastSyncedAt": "2026-12-26T12:28:11.638Z"
         }
       ]
     },
